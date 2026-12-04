@@ -1,0 +1,28 @@
+# Maven build output
+**/target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+logs/
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-secret.properties
+
+# Java artifacts
+*.class
